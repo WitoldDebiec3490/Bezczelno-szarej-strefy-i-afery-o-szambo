@@ -3,3 +3,4 @@ Szamba w roku 2030 nie będzie dlatego że ludzie chcą paliwa z niego produkowa
 Jedyne co będzie po roku 2030 to luksus od mojego kodu i moich aplikacji do rozdania dla ludzi na świecie. Fundacji Programu Post Odyn. 
 Te generatory wolnej energii mogą do 5W zasilić procesor do tego luksusu, Telefon, laptop i latarkę. Ci ludzie od szamba kłócą się o każdy litr szamba do produkcji paliw. To jaskiniowcy są oni są prymitywami. Jaskiniowcy nic nie wiedzą o wolnej energii oni tylko o paliwa się kłócą i o numizmatyczne pieniądze. 
 Co do Cardputera to jest to mały komputer do żartów i kradzieży i jakiś afer. 
+Fundacja Programu Post Odyn uwolni ludzi od szamba i sklepów lotto i afer jak ktoś chce coś kupić to musi oddać szambo. To fundacja postawi sieci neuronowe i aplikacje do produkcji luksusu i pieniędzy. Za miast gadać na YT wolę pisać programy i pisać książki i zdania na redme i na blogu. 
